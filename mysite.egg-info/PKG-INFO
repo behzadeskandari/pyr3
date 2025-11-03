@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: mysite
+Version: 0.1
+Requires-Dist: pyramid
+Requires-Dist: pyramid_jinja2
+Dynamic: requires-dist
