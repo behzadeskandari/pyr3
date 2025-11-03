@@ -9,6 +9,7 @@ def main(global_config, **settings):
     config.add_static_view(name='static', path='mysite:static')
 
     config.add_route('home_page', '/')
+    config.add_route('list', '/list')
     config.add_view(
         lambda request: {'site_name': 'MySite'},
         route_name='home_page',
